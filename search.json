@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Cornell University\nAugust 2025 – May 2029\n\nBachelor of Arts, Computer Science, Mathematics\nRelevant Coursework: Algorithms, Machine Learning, Object Oriented Programming, Theoretical Linear Algebra"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Cornell University\nAugust 2025 – May 2029\n\nBachelor of Arts, Computer Science, Mathematics\nRelevant Coursework: Algorithms, Machine Learning, Object Oriented Programming, Theoretical Linear Algebra"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Curriculum Vitae",
+    "section": "Experience",
+    "text": "Experience\n\nTutor, Cornell Math Support Center\nAugust 2026 – Present\n\n\nHosted drop-in office hours for Calculus I, Calculus II, Multivariable Calculus, Linear Algebra, and Differential Equations courses.\n\n\nIntern, Sustainable Investment Partners\nMay 2026 – August 2026\n\n\nTrained neural networks to classify credit market regimes with an error rate of 13%, an improvement of 27% over the previous classifier.\nResolved mistimed data pulls, incorrectly implemented signal functions, and poor NaN handling in FRED data processing.\nProduced documentation for over 30,000 lines of code to provide clarity for future development."
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Curriculum Vitae",
+    "section": "Projects",
+    "text": "Projects\n\nDirected Reading: Using Type Theory to Verify Properties of Circuits\n2026\n\n\nFormally verified that an implementation of a 4-requester round robin arbiter satisfied 8 necessary properties.\nConverted RTL instructions into a state machine program in Lean.\nResearched methods to efficiently convert RTL into the associated finite state machine.\nProgrammed an FPGA to demonstrate the properties of my circuit for a talk.\n\n\nGemSolver, a MegaGem Agent | Python, PyTorch, NumPy\nAug. 2026 – Sep. 2026\n\n\nImplemented the DREAM machine learning procedure from Steinberger et al. to learn a 3-5 person simultaneous-bidding card game with private and incomplete information.\nCreated a rules-accurate simulator for enabling self-play, based on the rules of the MegaGem game.\nTrained from -21 to +8.4 coins/game against heuristic-based opponents over 6.8 million self-play games, producing a test win rate of 49% in 5 player games.\n\n\nNews Clustering | TypeScript, Python, HTML\nJun. 2026 – Jul. 2026\n\n\nBuilt a news tracking pipeline ingesting 50+ RSS feeds by embedding articles with natural language processing, including using sentence transformers, and projecting via UMAP for 3D visualization.\nDesigned the backend pipeline to connect 1000+ articles per hour into 100+ threads using single linkage graphs with cosine similarity and time proximity, with automated hourly refreshing and deployment via GitHub Actions.\nBuilt classification logic to label threads as breaking, accelerating, fading, or stable based on hourly activity, and measured cross-outlet story divergence using cosine distance from thread centroids."
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Curriculum Vitae",
+    "section": "Skills",
+    "text": "Skills\nLanguages: Java, Python, C, Lean4, Rocq, Verilog, TypeScript, HTML\nLibraries: NumPy, Pandas, PyTorch, sentence-transformers"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Siddharth Menon",
+    "section": "",
+    "text": "I am a second-year undergraduate at Cornell University majoring in computer science and mathematics.\nMy primary interest is in using type theory to formally verify properties about programs. I am also interested in model architectures which take audiovisual data as input, and I am interested in how AI can be used to accelerate mathematical developments. I am currently reading Emily Riehl’s Category Theory in Context and the HoTT book. I am looking for research opportunities in computer science."
+  },
+  {
+    "objectID": "index.html#links",
+    "href": "index.html#links",
+    "title": "Siddharth Menon",
+    "section": "Links",
+    "text": "Links\n\n\nEmail\nGitHub\nLinkedIn"
+  }
+]
