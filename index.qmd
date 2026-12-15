@@ -1,0 +1,15 @@
+---
+title: "Siddharth Menon"
+---
+
+I am a second-year undergraduate at Cornell University majoring in computer science and mathematics.
+
+My primary interest is in using type theory to formally verify properties about programs. I am also interested in model architectures which take audiovisual data as input, and I am interested in how AI can be used to accelerate mathematical developments. I am currently reading Emily Riehl's _Category Theory in Context_ and the _HoTT_ book. I am looking for research opportunities in computer science.
+
+## Links
+
+<!-- Replace each example address with your own. -->
+
+- [Email](mailto:sidcmenon@aol.com)
+- [GitHub](https://github.com/sidcmenon)
+- [LinkedIn](https://www.linkedin.com/in/sidcmenon/)

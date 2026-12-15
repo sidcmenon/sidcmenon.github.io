@@ -1,0 +1,80 @@
+---
+title: "Curriculum Vitae"
+---
+
+<!--
+To offer a PDF: copy it into this folder as resume.pdf,
+then move the next line below this comment.
+
+[Download PDF](resume.pdf)
+-->
+
+## Education
+
+::: {.entry}
+**Cornell University**
+
+[August 2025 -- May 2029]{.date}
+:::
+
+Bachelor of Arts, Computer Science, Mathematics \
+Relevant Coursework: Algorithms, Machine Learning, Object Oriented Programming, Theoretical Linear Algebra
+
+
+## Experience
+
+::: {.entry}
+**Tutor, Cornell Math Support Center**
+
+[August 2026 -- Present]{.date}
+:::
+
+- Hosted drop-in office hours for Calculus I, Calculus II, Multivariable Calculus, Linear Algebra, and Differential Equations courses.
+
+::: {.entry}
+**Intern, Sustainable Investment Partners**
+
+[May 2026 -- August 2026]{.date}
+:::
+
+- Trained neural networks to classify credit market regimes with an error rate of 13%, an improvement of 27% over the previous classifier.
+- Resolved mistimed data pulls, incorrectly implemented signal functions, and poor NaN handling in FRED data processing.
+- Produced documentation for over 30,000 lines of code to provide clarity for future development.
+
+## Projects
+
+::: {.entry}
+**Directed Reading: Using Type Theory to Verify Properties of Circuits**
+
+[2026]{.date}
+:::
+
+- Formally verified that an implementation of a 4-requester round robin arbiter satisfied 8 necessary properties.
+- Converted RTL instructions into a state machine program in Lean.
+- Researched methods to efficiently convert RTL into the associated finite state machine.
+- Programmed an FPGA to demonstrate the properties of my circuit for a talk.
+
+::: {.entry}
+**GemSolver, a MegaGem Agent** | Python, PyTorch, NumPy
+
+[Aug. 2026 – Sep. 2026]{.date}
+:::
+
+- Implemented the DREAM machine learning procedure from Steinberger *et al.* to learn a 3-5 person simultaneous-bidding card game with private and incomplete information.
+- Created a rules-accurate simulator for enabling self-play, based on the rules of the MegaGem game.
+- Trained from -21 to +8.4 coins/game against heuristic-based opponents over 6.8 million self-play games, producing a test win rate of 49% in 5 player games.
+
+::: {.entry}
+**News Clustering** | TypeScript, Python, HTML
+
+[Jun. 2026 – Jul. 2026]{.date}
+:::
+
+- Built a news tracking pipeline ingesting 50+ RSS feeds by embedding articles with natural language processing, including using sentence transformers, and projecting via UMAP for 3D visualization.
+- Designed the backend pipeline to connect 1000+ articles per hour into 100+ threads using single linkage graphs with cosine similarity and time proximity, with automated hourly refreshing and deployment via GitHub Actions.
+- Built classification logic to label threads as breaking, accelerating, fading, or stable based on hourly activity, and measured cross-outlet story divergence using cosine distance from thread centroids.
+
+## Skills
+
+Languages: Java, Python, C, Lean4, Rocq, Verilog, TypeScript, HTML \
+Libraries: NumPy, Pandas, PyTorch, sentence-transformers

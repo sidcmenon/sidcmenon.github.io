@@ -1,0 +1,23 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - resume.qmd
+
+website:
+  title: "Siddharth Menon"
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - href: resume.qmd
+        text: CV
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme.scss]
+      dark: [cosmo, theme.scss, theme-dark.scss]
+    respect-user-color-scheme: true
+    css: styles.css
+    toc: false
